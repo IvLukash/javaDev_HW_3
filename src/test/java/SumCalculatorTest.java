@@ -19,6 +19,13 @@ class SumCalculatorTest {
     }
 
     @Test
+    public void testThatSumFor3HandledCorrectly() {
+        int expected = 6;
+        int actual = calculator.sum(3);
+        assertEquals(expected, actual);
+    }
+
+    @Test
     public void testThatSumFor6HandledCorrectly() {
         int expected = 21;
         int actual = calculator.sum(6);
